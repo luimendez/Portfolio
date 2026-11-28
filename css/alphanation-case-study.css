@@ -356,14 +356,14 @@ section[id] { scroll-margin-top: 84px; }
 .tour-inline { display: none; }
 
 .also-title { margin-top: 4rem; }
-.also { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.also { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; }
 .also-item { display: flex; flex-direction: column; gap: .4rem; padding: 1.3rem; }
 .also-item svg { width: 26px; height: 26px; margin-bottom: .35rem; color: var(--lake); }
 .also-item h4 { font-size: 1rem; font-weight: 800; }
 .also-item p { font-size: .875rem; line-height: 1.5; color: var(--body); }
 
 @media (max-width: 1100px) {
-  .also { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .also { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
   .tour { grid-template-columns: minmax(0, 1fr); }
